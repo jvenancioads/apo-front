@@ -1,2 +1,27 @@
-# apo-front
-APO Fundamentos Prog. para Internet
+# Gerador de Currículos Online
+
+Aplicação desenvolvida como parte da Atividade Prática Orientada (APO) da disciplina *Fundamentos de Programação para Internet* – UNIPAR EAD.
+
+## 🧱 Tecnologias Utilizadas
+- HTML5  
+- CSS3  
+- JavaScript + jQuery  
+- PHP  
+- Bootstrap (opcional)
+
+## 🚀 Funcionalidades
+- Formulário dinâmico com cálculo automático de idade  
+- Adição de experiências e referências com jQuery  
+- Geração automática do currículo via PHP  
+- Opção de download (window.print)
+
+## 💻 Como Executar
+1. Instale o XAMPP.
+2. Coloque a pasta gerador-curriculo em htdocs.
+3. Acesse: http://localhost/APO-Front/.
+4. Preencha o formulário e gere seu currículo.
+5. Para baixar, clique em *“Baixar Currículo (PDF)”*.
+
+## 👨‍💻 Autor
+Desenvolvido por [Joao Venancio] – RA [09051324]  
+UNIPAR EAD – Fundamentos de Programação para Internet
